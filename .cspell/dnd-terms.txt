@@ -9,12 +9,9 @@ Aboleths
 Aetheir
 Aganazzar
 Aganazzar's
-Avar
-Menlast
 Agathys
 Ahhh
 Akhila
-Bahamut
 Alaundo
 Amaunator's
 Amaunator’s
@@ -50,6 +47,7 @@ Asmodeus
 Asmodeus's
 Athkatla
 Athlear
+Avar
 Avernian
 Avronin’s
 Axari
@@ -60,6 +58,7 @@ Azima
 Baator
 Baatorian
 Baazit
+Bahamut
 Baldur's
 Balduran
 Baldurians
@@ -95,8 +94,8 @@ Bhaltus
 Bitterbreath
 Blindsense
 blindsense
-Blindsight
 blindsight
+Blindsight
 Bloodfuel
 Bloodfuelled
 Boareskyr
@@ -108,8 +107,8 @@ Branik
 Brego
 Brullmerath
 buildup
-Bulezau
 bulezau
+Bulezau
 Calimshan
 caltrips
 cambion
@@ -126,8 +125,8 @@ channeled
 charnel
 Chazaqiel
 Chionthar
-Chomper
 chomper
+Chomper
 Chuld
 Chult
 Chultan
@@ -156,6 +155,7 @@ Darli
 defense
 defenses
 Degault
+delvings
 demiplane
 Demiplane
 Deneir
@@ -273,8 +273,8 @@ glabrezus
 Glanring
 Glasya
 Glasya’s
-gnoll
 Gnoll
+gnoll
 gnoll's
 gnolls
 goblinoids
@@ -360,8 +360,8 @@ Karthis
 Karthis'
 Kayliss
 Kell
-Kenku
 kenku
+Kenku
 kenkus
 kenku’s
 Kentarch
@@ -423,8 +423,8 @@ maneuvers
 Manip
 Manizer
 mans
-Mantlemorn
 mantlemorn
+Mantlemorn
 Maon
 Maon's
 marid
@@ -437,6 +437,7 @@ Mecolath
 Mecolath's
 Melf
 Melf's
+Menlast
 mephit
 Merregon
 Merrywile
