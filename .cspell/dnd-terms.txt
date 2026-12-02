@@ -273,8 +273,8 @@ glabrezus
 Glanring
 Glasya
 Glasya’s
-Gnoll
 gnoll
+Gnoll
 gnoll's
 gnolls
 goblinoids
@@ -311,8 +311,8 @@ hellhound
 Hellrider
 Hellriders
 hellscape
-hezrou
 Hezrou
+hezrou
 hezrous
 Hhune
 Higglesworth
@@ -473,8 +473,8 @@ Najara
 Nalfeshnee
 nalfeshnee
 Nambu
-Narzugon
 narzugon
+Narzugon
 Nascius
 Navatar
 Nebukath
@@ -783,6 +783,7 @@ Yael's
 Yael’s
 Yeenoghu
 Yeenoghu’s
+yeth
 Ygnath
 ygnath
 Yugoloth
