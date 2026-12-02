@@ -252,6 +252,7 @@ frontlines
 fueled
 fulfill
 Furyondy
+Gardmore
 Galens
 Gargauth
 Geas
@@ -260,6 +261,7 @@ genasi
 Geryon
 Githyanki
 githyanki
+githzerai
 Glabrezu
 glabrezu
 glabrezu's
@@ -426,6 +428,7 @@ marilith
 Marithidran
 Marvius
 Mechanus
+Mecolath
 Melf's
 Melf
 mephit
