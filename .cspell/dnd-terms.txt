@@ -46,6 +46,7 @@ Askalan
 Asmodeus
 Asmodeus's
 Athkatla
+Athlear
 Avernian
 Avronin’s
 Axari
@@ -468,6 +469,7 @@ Nascius
 Navatar
 Nebukath
 Nebukath's
+Nentir
 Nessus
 Netitia
 Neverember
